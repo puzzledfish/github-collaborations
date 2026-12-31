@@ -2,7 +2,7 @@
 name: "✨ Feature Request"
 about: 새로운 기능 제안을 남겨주세요
 title: "[FEAT] "
-labels: backend, devOps, frontend
+labels: backend, devops, frontend
 assignees: ''
 
 ---
